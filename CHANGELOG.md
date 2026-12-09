@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.5.0] - 2026-12-09
+
+### Changed
+
+- deps-dev(deps-dev): bump brace-expansion from 1.1.12 to 1.1.22 (#101)
+- bump postcss from 8.5.6 to 8.5.34 in /webview (#94)
+- deps-dev(deps-dev): bump globals from 17.4.0 to 17.15.0 (#81)
+- align .github with the template (workflows, rulesets, settings) (#78)
+
 ## [2.4.0] - 2026-03-21
 
 ### ✨ Added
