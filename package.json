@@ -2,7 +2,7 @@
   "name": "winccoa-vscode-logviewer",
   "displayName": "WinCC OA LogViewer",
   "description": "LogViewer for WinCC OA - View and analyze log files in real-time",
-  "publisher": "RichardJanisch",
+  "publisher": "winccoa-tools-pack",
   "version": "2.4.0",
   "author": "RichardJanisch",
   "license": "MIT",
