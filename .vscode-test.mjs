@@ -8,11 +8,12 @@ export default defineConfig({
     tests: [
         {
             label: 'unitTests',
-            files: 'dist/test/suite/index.js',
+            files: 'dist/test/suite/**/*.test.js',
             version: 'stable',
             mocha: {
                 ui: 'tdd',
-                timeout: 30000
+                timeout: 30000,
+                failZero: true
             }
         },
         {
